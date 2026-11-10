@@ -33,6 +33,8 @@
     devShells.default = pkgs.mkShell {
       name = "config-dev";
       packages = [
+        pkgs.age
+        pkgs.sops
         pkgs.jujutsu
         pkgs.alejandra
       ];
