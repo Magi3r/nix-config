@@ -30,6 +30,7 @@
       <print-and-scan>
       <apps/gui>
       <powerManagement>
+      <eduroam>
       <wubbaboo>
       # ##############
       # <locale>
