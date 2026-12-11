@@ -1,5 +1,9 @@
 {
   den.aspects.eduroam = {
+    user,
+    host,
+    ...
+  }: {
     nixos = {
       pkgs,
       lib,
@@ -32,10 +36,10 @@
                   url = "https://repo.harica.gr/certs/HARICA-TLS-Root-2021-ECC.der";
                   hash = "sha256-P5nMR0rPzk3+1YeUZl5HjRVHc58ueA8btMqbEzCX1AE=";
                 };
-              anonymous-identity = "eduroam2025@uni-kiel.de";
-              identity = "\${EDUROAM_ID}@uni-kiel.de";
+              anonymous-identity = "\${EDUROAM_ANON_ID}";
+              identity = "\${EDUROAM_ID}";
               password = "\${EDUROAM_PASSWORD}";
-              domain-suffix-match = "uni-kiel.de";
+              domain-suffix-match = "\${EDUROAM_DOMAIN_SUFFIX}";
             };
           };
         in {
