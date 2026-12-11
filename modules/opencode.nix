@@ -21,9 +21,9 @@
                   reasoning = false;
                   tools = true;
                   input = ["text" "image"];
-                  # limit = {
-                  #   context = 1000000;
-                  # };
+                  limit = {
+                    context = 1000000;
+                  };
                 };
                 "qwen3.6:35b" = {
                   name = "qwen3.6:35b";
