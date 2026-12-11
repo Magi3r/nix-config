@@ -13,7 +13,7 @@ time_format = "{:%H:%M}"
 date_format = "%A, %x"
 avatar_path = "~/.face"
 telemetry_enabled = false
-app_icon_colorize = false
+# app_icon_colorize = false
 polkit_agent = true
 
 [shell.shadow]
@@ -123,6 +123,7 @@ visualization = "gauge"
 display = "icon_and_text"
 max_length = 145
 title_scroll = "on_hover"
+colorize_icons = false
 
 [widget.media]
 artist_first = true
@@ -137,10 +138,12 @@ labels_only_when_occupied = true
 focused_color = "primary"
 occupied_color = "secondary"
 empty_color = "secondary"
+colorize_icons = false
 
 [widget.tray]
 drawer = true
 drawer_columns = 3
+colorize_icons = false
 
 [widget.notifications]
 hide_when_no_unread = false
@@ -171,6 +174,7 @@ scale = 1.0
 background_opacity = 0.97
 offset_x = 20
 offset_y = 8
+colorize_icons = false
 
 [osd]
 position = "top_right"
@@ -184,6 +188,7 @@ offset_y = 8
 enable_overdrive = false
 enable_sounds = false
 sound_volume = 0.5
+colorize_icons = false
 
 [brightness]
 enable_ddcutil = false

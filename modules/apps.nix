@@ -127,6 +127,7 @@
         <ghostty>
         <bitwarden-desktop>
         <zen-browser>
+        <filebrowser>
       ];
     };
 
