@@ -37,6 +37,7 @@
         pkgs.sops
         pkgs.jujutsu
         pkgs.alejandra
+        pkgs.nixd
       ];
     };
   };
