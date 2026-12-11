@@ -1,0 +1,30 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["config:recommended"],
+  "dependencyDashboard": {"enabled":true},
+  "timezone": "Europe/Berlin",
+  "prConcurrentLimit": 10,
+  "prHourlyLimit": 3,
+  "automerge": false,
+  "ignorePaths": ["legacy/**", "secrets/**"],
+  "nix": {
+    "enabled": true
+  },
+  "packageRules": [
+    {
+      "description": "Update nixpkgs weekly",
+      "matchManagers": ["nix"],
+      "matchDepNames": ["nixpkgs"],
+      "schedule": ["every monday"]
+    },
+    {
+      "description": "Update GitHub Actions weekly",
+      "matchManagers": ["github-actions"],
+      "schedule": ["every monday"]
+    }
+  ],
+  "lockFileMaintenance": {
+    "enabled": true,
+    "schedule": ["before 4am on monday"]
+  }
+}
