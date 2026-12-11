@@ -26,5 +26,17 @@
   "lockFileMaintenance": {
     "enabled": true,
     "schedule": ["before 4am on monday"]
-  }
+  },
+  "customManagers": [
+      {
+        "customType": "regex",
+        "description": "Update OCI images in Nix files",
+        "managerFilePatterns": ["/\\.nix$/"],
+        "matchStrings": [
+          "image\\s*=\\s*\"(?<depName>[^\"]+):(?<currentValue>[^\"@]+)(?:@(?<currentDigest>sha256:[a-f0-9]+))?\""
+        ],
+        "datasourceTemplate": "docker",
+        "versioningTemplate": "docker"
+      }
+    ]
 }
