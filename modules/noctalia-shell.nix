@@ -5,7 +5,7 @@
 }: {
   flake-file.inputs = {
     noctalia.url = "github:noctalia-dev/noctalia";
-    noctalia.inputs.nixpkgs.follows = "nixpkgs";
+    # noctalia.inputs.nixpkgs.follows = "nixpkgs";
   };
 
   den.aspects.noctalia-shell = {
