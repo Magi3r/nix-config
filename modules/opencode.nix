@@ -16,10 +16,20 @@
                 baseURL = "http://localhost:3000/api";
               };
               models = {
+                "qwen4:latest" = {
+                  name = "qwen4:latest";
+                  reasoning = false;
+                  tools = true;
+                  input = ["text" "image"];
+                  # limit = {
+                  #   context = 1000000;
+                  # };
+                };
                 "qwen3.6:35b" = {
                   name = "qwen3.6:35b";
                   reasoning = false;
                   tools = true;
+                  input = ["text" "image"];
                 };
                 "gpt-oss:20b" = {
                   name = "gpt-oss:20b";
