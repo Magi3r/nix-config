@@ -35,7 +35,7 @@
       '';
 
       virtualisation.oci-containers.containers.filebrowser = {
-        image = "gtstef/filebrowser:2.1.0-stable";
+        image = "gtstef/filebrowser:2.1.1-stable";
         autoStart = true;
         user = "1000:1000";
         ports = [
